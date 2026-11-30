@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/0242-valid-anagram) |
 | [0299-bulls-and-cows](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/0299-bulls-and-cows) |
+| [1357-apply-discount-every-n-orders](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/1357-apply-discount-every-n-orders) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 ## String
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/0414-third-maximum-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0494-target-sum](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/0494-target-sum) |
+| [1357-apply-discount-every-n-orders](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/1357-apply-discount-every-n-orders) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/0155-min-stack) |
+| [1357-apply-discount-every-n-orders](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/1357-apply-discount-every-n-orders) |
 ## Counting
 |  |
 | ------- |
