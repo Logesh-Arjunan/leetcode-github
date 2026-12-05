@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/0344-reverse-string) |
 | [0415-add-strings](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/0415-add-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sliding Window
 |  |
 | ------- |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/0067-add-binary) |
 | [0415-add-strings](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/0415-add-strings) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Binary Search
 |  |
 | ------- |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/0094-binary-tree-inorder-traversal) |
 | [0155-min-stack](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/0155-min-stack) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Logesh-Arjunan/leetcode-github/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Depth-First Search
 |  |
 | ------- |
